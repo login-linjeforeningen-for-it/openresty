@@ -11,6 +11,7 @@ services:
       options:
         max-size: "10m"
         max-file: "3"
+        tag: openresty
     volumes:
       - ./${NGINX_MAIN_CONF:-nginx/conf/nginx.conf}:/usr/local/openresty/nginx/conf/nginx.conf:ro
       - ./${NGINX_CONF_FILE:-nginx/conf.d/default.conf}:/usr/local/openresty/nginx/conf.d/default.conf:ro
